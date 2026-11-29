@@ -323,41 +323,31 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: www.amazon.com
-  - encryption: none
-    name: 🇳🇱NL_21
-    network: ws
-    port: 80
-    server: 163.172.214.188
-    type: vless
-    udp: true
-    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-    ws-opts:
-      headers:
-        Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: aes-128-gcm
-    name: 🇳🇱NL_22
+    name: 🇳🇱NL_21
     password: shadowsocks
     port: 443
     server: 158.173.20.208
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_23
+    name: 🇳🇱NL_22
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 443
     server: 193.29.139.235
     type: ss
     udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US_8
+    password: bQZl7HDxSabr1FurTYQHFU
+    port: 443
+    server: 216.105.168.18
+    type: ss
+    udp: true
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_8
+    name: 🇺🇸US_9
     network: tcp
     port: 23576
     reality-opts:
@@ -381,7 +371,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_9
+    name: 🇺🇸US_10
     network: tcp
     port: 23576
     reality-opts:
@@ -398,7 +388,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_10
+    name: 🇺🇸US_11
     network: tcp
     port: 23576
     reality-opts:
@@ -416,7 +406,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇺🇸US_11
+    name: 🇺🇸US_12
     network: tcp
     port: 18000
     server: 169.197.142.22
@@ -430,7 +420,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_12
+    name: 🇺🇸US_13
     network: tcp
     port: 23576
     reality-opts:
@@ -446,7 +436,7 @@ proxies:
     servername: fuck.rkn
   - client-fingerprint: chrome
     encryption: none
-    name: ❓Other_3
+    name: 🇵🇱PL_1
     network: tcp
     port: 443
     server: 81.163.22.114
@@ -458,7 +448,7 @@ proxies:
     packet-encoding: xudp
     servername: oecxdhvdfbmwptoldi.fcloudservices.lat
   - cipher: aes-128-gcm
-    name: 🇺🇸US_13
+    name: 🇺🇸US_14
     password: shadowsocks
     port: 443
     server: 156.146.38.170
@@ -490,7 +480,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇺🇸US_14
+    name: 🇺🇸US_15
     network: tcp
     port: 18000
     server: 38.91.107.49
@@ -511,7 +501,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_24
+    name: 🇳🇱NL_23
     network: tcp
     port: 23576
     reality-opts:
@@ -528,7 +518,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_25
+    name: 🇳🇱NL_24
     network: tcp
     port: 23576
     reality-opts:
@@ -545,7 +535,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_15
+    name: 🇺🇸US_16
     network: tcp
     port: 443
     reality-opts:
@@ -562,7 +552,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_26
+    name: 🇳🇱NL_25
     network: tcp
     port: 23576
     reality-opts:
@@ -579,7 +569,24 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_27
+    name: 🇺🇸US_17
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+      short-id: ""
+    server: 47.253.226.114
+    tls: true
+    type: vless
+    udp: true
+    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+    xudp: true
+    packet-encoding: xudp
+    servername: www.cloudflare.com
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: 🇳🇱NL_26
     network: tcp
     port: 23576
     reality-opts:
@@ -594,7 +601,7 @@ proxies:
     packet-encoding: xudp
     servername: fuck.rkn
   - cipher: aes-256-gcm
-    name: 🇺🇸US_16
+    name: 🇺🇸US_18
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 185.215.132.18
@@ -611,7 +618,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇺🇸US_17
+    name: 🇺🇸US_19
     network: tcp
     port: 18000
     server: 67.220.95.3
@@ -624,7 +631,7 @@ proxies:
     packet-encoding: xudp
   - client-fingerprint: qq
     encryption: none
-    name: 🇳🇱NL_28
+    name: 🇳🇱NL_27
     network: ws
     port: 443
     server: fr-free.fastestrelay.com
@@ -635,8 +642,8 @@ proxies:
     ws-opts:
       headers:
         Host: fr-free.fastestrelay.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/31.0.1650.57 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/57.0.2987.133 Safari/537.36
       path: /700gvl?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     xudp: true
     packet-encoding: xudp
@@ -644,7 +651,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_18
+    name: 🇺🇸US_20
     network: tcp
     port: 443
     reality-opts:
@@ -691,8 +698,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
-          Chrome/12.0.742.100 Safari/534.30
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/70.0.3538.67 Safari/537.36
       path: /proxyip=ProxyIP.JP.CMLiussss.net?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     xudp: true
     packet-encoding: xudp
@@ -701,7 +708,7 @@ proxies:
       - http/1.1
     client-fingerprint: unsafe
     encryption: none
-    name: 🇮🇳IN_1
+    name: ❓Other_3
     network: ws
     port: 443
     server: 188.114.98.0
@@ -712,8 +719,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/67.0.3396.87 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.77 Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
     xudp: true
     packet-encoding: xudp
@@ -733,9 +740,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.77 Safari/537.36
       path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
     xudp: true
     packet-encoding: xudp
@@ -743,7 +749,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_29
+    name: 🇳🇱NL_28
     network: tcp
     port: 23576
     reality-opts:
