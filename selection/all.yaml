@@ -188,20 +188,6 @@ proxies:
       udp: true
       uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
       xudp: true
-    - encryption: none
-      name: "\U0001F1EB\U0001F1F7FR_3"
-      network: ws
-      port: "80"
-      server: 152.228.162.19
-      type: vless
-      udp: true
-      uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
-      ws-opts:
-        headers:
-            Host: akamaized.net
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.1916.153 Safari/537.36
-        path: /vless/
-      xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
@@ -250,7 +236,7 @@ proxies:
       ws-opts:
         headers:
             Host: hw7.jirjirakirani.com.
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
         path: /
       xudp: true
     - cipher: chacha20-ietf-poly1305
@@ -309,14 +295,14 @@ proxies:
       uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
       xudp: true
     - cipher: chacha20-ietf-poly1305
-      name: ❓Other_1
+      name: "\U0001F1F3\U0001F1F1NL_23"
       password: k1dBOmOB4oqi7Ump37a1bQ
       port: "8080"
       server: 82.38.31.179
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_23"
+      name: "\U0001F1F3\U0001F1F1NL_24"
       password: k1dBOmOB4oqi7Ump37a1bQ
       port: "8080"
       server: 82.38.31.203
@@ -326,7 +312,7 @@ proxies:
       encryption: none
       grpc-opts:
         grpc-service-name: grpc_common3
-      name: ❓Other_2
+      name: ❓Other_1
       network: grpc
       port: "51671"
       reality-opts:
@@ -339,20 +325,6 @@ proxies:
       udp: true
       uuid: 75cc7568-abb0-46a8-88be-8137d3c647d4
       xudp: true
-    - encryption: none
-      name: "\U0001F1E9\U0001F1EADE_2"
-      network: ws
-      port: "80"
-      server: OV-Germany1.09vpn.com
-      type: vless
-      udp: true
-      uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-      ws-opts:
-        headers:
-            Host: OV-Germany1.09vpn.com
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-        path: /vless/
-      xudp: true
     - cipher: aes-128-gcm
       name: "\U0001F1EC\U0001F1E7GB_1"
       password: shadowsocks
@@ -361,21 +333,28 @@ proxies:
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_24"
+      name: "\U0001F1F3\U0001F1F1NL_25"
+      password: QCXDxuDlTTMD7jtgHUjIoj
+      port: "8080"
+      server: 193.29.139.168
+      type: ss
+      udp: true
+    - cipher: chacha20-ietf-poly1305
+      name: "\U0001F1F3\U0001F1F1NL_26"
       password: oZIoA69Q8yhcQV8ka3Pa3A
       port: "443"
       server: 82.38.31.162
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_25"
+      name: "\U0001F1F3\U0001F1F1NL_27"
       password: k1dBOmOB4oqi7Ump37a1bQ
       port: "8080"
       server: 82.38.31.184
       type: ss
       udp: true
     - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_3"
+      name: "\U0001F1E9\U0001F1EADE_2"
       password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
       port: "443"
       server: 8.211.56.24
@@ -495,21 +474,21 @@ proxies:
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_26"
+      name: "\U0001F1F3\U0001F1F1NL_28"
       password: oZIoA69Q8yhcQV8ka3Pa3A
       port: "443"
       server: 82.38.31.165
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_27"
+      name: "\U0001F1F3\U0001F1F1NL_29"
       password: oZIoA69Q8yhcQV8ka3Pa3A
       port: "8080"
       server: 82.38.31.35
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_28"
+      name: "\U0001F1F3\U0001F1F1NL_30"
       password: k1dBOmOB4oqi7Ump37a1bQ
       port: "8080"
       server: 82.38.31.215
@@ -522,22 +501,29 @@ proxies:
       server: 49.51.39.148
       type: ss
       udp: true
+    - encryption: none
+      name: "\U0001F1F3\U0001F1F1NL_31"
+      network: ws
+      port: "80"
+      server: 163.172.214.188
+      type: vless
+      udp: true
+      uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+      ws-opts:
+        headers:
+            Host: sc-thenetherlands1.09vpn.com
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
+        path: /vless/
+      xudp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_29"
+      name: "\U0001F1F3\U0001F1F1NL_32"
       password: oZIoA69Q8yhcQV8ka3Pa3A
       port: "8080"
       server: 82.38.31.46
       type: ss
       udp: true
-    - cipher: aes-128-gcm
-      name: "\U0001F1F3\U0001F1F1NL_30"
-      password: shadowsocks
-      port: "443"
-      server: 158.173.20.208
-      type: ss
-      udp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_31"
+      name: "\U0001F1F3\U0001F1F1NL_33"
       password: oZIoA69Q8yhcQV8ka3Pa3A
       port: "443"
       server: 193.29.139.235
@@ -574,7 +560,7 @@ proxies:
       uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_4"
+      name: "\U0001F1E9\U0001F1EADE_3"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 185.176.204.18
@@ -599,7 +585,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: ❓Other_3
+      name: ❓Other_2
       network: tcp
       port: "443"
       reality-opts:
@@ -657,18 +643,6 @@ proxies:
       type: vless
       udp: true
       uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F5\U0001F1F1PL_1"
-      network: tcp
-      port: "443"
-      server: 81.163.22.114
-      servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-      tls: true
-      type: vless
-      udp: true
-      uuid: 00000000-0000-0001-0000-000000000000
       xudp: true
     - cipher: aes-128-gcm
       name: "\U0001F1FA\U0001F1F8US_17"
@@ -738,7 +712,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_32"
+      name: "\U0001F1F3\U0001F1F1NL_34"
       network: tcp
       port: "23576"
       reality-opts:
@@ -754,7 +728,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_33"
+      name: "\U0001F1F3\U0001F1F1NL_35"
       network: tcp
       port: "23576"
       reality-opts:
@@ -770,7 +744,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_34"
+      name: "\U0001F1F3\U0001F1F1NL_36"
       network: tcp
       port: "23576"
       reality-opts:
@@ -802,7 +776,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_35"
+      name: "\U0001F1F3\U0001F1F1NL_37"
       network: tcp
       port: "23576"
       reality-opts:
@@ -814,20 +788,6 @@ proxies:
       type: vless
       udp: true
       uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-      xudp: true
-    - encryption: none
-      name: "\U0001F1EB\U0001F1F7FR_4"
-      network: ws
-      port: "80"
-      server: ov-france1.09vpn.com
-      type: vless
-      udp: true
-      uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-      ws-opts:
-        headers:
-            Host: ov-france1.09vpn.com
-            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
-        path: /vless/
       xudp: true
     - cipher: aes-256-gcm
       name: "\U0001F1FA\U0001F1F8US_21"
@@ -853,7 +813,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_36"
+      name: "\U0001F1F3\U0001F1F1NL_38"
       network: tcp
       port: "23576"
       reality-opts:
