@@ -147,22 +147,6 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: fuck.rkn
-  - encryption: none
-    name: 🇫🇷FR_2
-    network: ws
-    port: 80
-    server: 152.228.162.19
-    type: vless
-    udp: true
-    uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
-    ws-opts:
-      headers:
-        Host: akamaized.net
-        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/41.0.2272.104 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
@@ -195,8 +179,8 @@ proxies:
     ws-opts:
       headers:
         Host: hw7.jirjirakirani.com.
-        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.90 Safari/537.36
       path: /
     xudp: true
     packet-encoding: xudp
@@ -328,7 +312,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇷FR_3
+    name: 🇫🇷FR_2
     network: tcp
     port: 23576
     reality-opts:
@@ -342,22 +326,6 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: fuck.rkn
-  - encryption: none
-    name: 🇩🇪DE_2
-    network: ws
-    port: 80
-    server: OV-Germany1.09vpn.com
-    type: vless
-    udp: true
-    uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-    ws-opts:
-      headers:
-        Host: OV-Germany1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/69.0.3497.100 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: aes-128-gcm
     name: 🇬🇧GB_1
     password: shadowsocks
@@ -422,7 +390,7 @@ proxies:
     type: ss
     udp: true
   - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_3
+    name: ❓Other_3
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     port: 443
     server: 8.209.80.17
@@ -575,41 +543,32 @@ proxies:
     server: 49.51.39.148
     type: ss
     udp: true
-  - encryption: none
-    name: 🇳🇱NL_33
-    network: ws
-    port: 80
-    server: 163.172.214.188
-    type: vless
-    udp: true
-    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-    ws-opts:
-      headers:
-        Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/56.0.2924.87 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_34
+    name: 🇳🇱NL_33
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 82.38.31.46
     type: ss
     udp: true
   - cipher: aes-128-gcm
-    name: 🇳🇱NL_35
+    name: 🇳🇱NL_34
     password: shadowsocks
     port: 443
     server: 158.173.20.208
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_36
+    name: 🇳🇱NL_35
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 443
     server: 193.29.139.235
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇴NO_1
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 185.213.23.63
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
@@ -637,7 +596,7 @@ proxies:
     packet-encoding: xudp
     servername: fuck.rkn
   - cipher: aes-256-gcm
-    name: 🇩🇪DE_4
+    name: 🇩🇪DE_2
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 185.176.204.18
@@ -748,23 +707,6 @@ proxies:
     uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
     xudp: true
     packet-encoding: xudp
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: 🇺🇸US_19
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-      short-id: ""
-    server: 47.253.226.114
-    tls: true
-    type: vless
-    udp: true
-    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-    xudp: true
-    packet-encoding: xudp
-    servername: www.cloudflare.com
   - cipher: aes-128-gcm
     name: 🇬🇧GB_2
     password: shadowsocks
@@ -776,7 +718,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇺🇸US_20
+    name: 🇺🇸US_19
     network: tcp
     port: 18000
     server: 38.91.107.49
@@ -797,7 +739,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_37
+    name: 🇳🇱NL_36
     network: tcp
     port: 23576
     reality-opts:
@@ -814,7 +756,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_38
+    name: 🇳🇱NL_37
     network: tcp
     port: 23576
     reality-opts:
@@ -831,7 +773,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_39
+    name: 🇳🇱NL_38
     network: tcp
     port: 23576
     reality-opts:
@@ -848,7 +790,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_21
+    name: 🇺🇸US_20
     network: tcp
     port: 443
     reality-opts:
@@ -865,7 +807,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_40
+    name: 🇳🇱NL_39
     network: tcp
     port: 23576
     reality-opts:
@@ -879,8 +821,25 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: fuck.rkn
+  - encryption: none
+    name: ❓Other_4
+    network: ws
+    port: 80
+    server: ov-france1.09vpn.com
+    type: vless
+    udp: true
+    uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+    ws-opts:
+      headers:
+        Host: ov-france1.09vpn.com
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv)
+          AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91
+          Mobile Safari/537.36
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
   - cipher: aes-256-gcm
-    name: 🇺🇸US_22
+    name: 🇺🇸US_21
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 185.215.132.18
@@ -890,7 +849,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇺🇸US_23
+    name: 🇺🇸US_22
     network: tcp
     port: 18000
     server: 67.220.95.3
@@ -904,7 +863,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_41
+    name: 🇳🇱NL_40
     network: tcp
     port: 23576
     reality-opts:
@@ -921,7 +880,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_24
+    name: 🇺🇸US_23
     network: tcp
     port: 443
     reality-opts:
@@ -951,7 +910,7 @@ proxies:
       headers:
         Host: freeceshi6.frii.site
         User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/40.0.2214.115 Safari/537.36
+          Gecko) Chrome/50.0.2661.102 Safari/537.36
       path: /proxyip
     xudp: true
     packet-encoding: xudp
@@ -960,7 +919,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇩🇪DE_5
+    name: 🇩🇪DE_3
     network: ws
     port: 443
     server: 172.67.156.121
@@ -978,7 +937,7 @@ proxies:
     servername: www.gptcloudai.com
   - client-fingerprint: chrome
     encryption: none
-    name: 🇩🇪DE_6
+    name: 🇩🇪DE_4
     network: ws
     port: 8443
     server: 172.64.154.113
@@ -989,8 +948,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/46.0.2490.80 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.90 Safari/537.36
       path: /proxyip=ProxyIP.JP.CMLiussss.netfp=chrome
     xudp: true
     packet-encoding: xudp
@@ -1010,30 +969,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1606 Build/MMB29M)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile
-          Safari/537.36
-      path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    xudp: true
-    packet-encoding: xudp
-    servername: freeceshi6.frii.site
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: 🇩🇪DE_7
-    network: ws
-    port: 443
-    server: 202.37.33.80
-    tls: true
-    type: vless
-    udp: true
-    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-    ws-opts:
-      headers:
-        Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/61.0.3163.79 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/41.0.2272.101 Safari/537.36
       path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     xudp: true
     packet-encoding: xudp
@@ -1045,6 +982,27 @@ proxies:
     name: 🇦🇿AZ_2
     network: ws
     port: 443
+    server: 202.37.33.80
+    tls: true
+    type: vless
+    udp: true
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    ws-opts:
+      headers:
+        Host: freeceshi6.frii.site
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/63.0.3239.132 Safari/537.36
+      path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    xudp: true
+    packet-encoding: xudp
+    servername: freeceshi6.frii.site
+  - alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: 🇦🇿AZ_3
+    network: ws
+    port: 443
     server: 172.64.150.28
     tls: true
     type: vless
@@ -1053,8 +1011,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/41.0.2272.101 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/56.0.2924.87 Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     xudp: true
     packet-encoding: xudp
@@ -1074,8 +1032,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/57.0.2987.133 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/36.0.1985.143 Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     xudp: true
     packet-encoding: xudp
@@ -1084,7 +1042,7 @@ proxies:
       - http/1.1
     client-fingerprint: chrome
     encryption: none
-    name: 🇩🇪DE_8
+    name: 🇩🇪DE_5
     network: ws
     port: 443
     server: 162.159.254.201
@@ -1095,8 +1053,8 @@ proxies:
     ws-opts:
       headers:
         Host: freeceshi6.frii.site
-        User-Agent: Mozilla/5.0 (X11; U; Linux i586; en-US) AppleWebKit/533.2 (KHTML,
-          like Gecko) Chrome/5.0.342.1 Safari/533.2
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/55.0.2883.87 Safari/537.36
       path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
     xudp: true
     packet-encoding: xudp
