@@ -16,6 +16,23 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: de.stream-node6.com
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: ❓Other_2
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+      short-id: "abcdef"
+    server: 45.129.242.56
+    tls: true
+    type: vless
+    udp: true
+    uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+    xudp: true
+    packet-encoding: xudp
+    servername: www.cloudflare.com
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_1
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -41,46 +58,53 @@ proxies:
     name: 🇳🇱NL_4
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
-    server: 82.38.31.200
+    server: 82.38.31.217
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_5
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
-    server: 82.38.31.206
+    server: 82.38.31.200
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_6
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.206
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL_7
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 82.38.31.61
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_7
+    name: 🇳🇱NL_8
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.207
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_8
+    name: 🇳🇱NL_9
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.208
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_9
+    name: 🇳🇱NL_10
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.218
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_10
+    name: 🇳🇱NL_11
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.178
@@ -89,7 +113,7 @@ proxies:
   - client-fingerprint: qq
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_11
+    name: 🇳🇱NL_12
     network: tcp
     port: 443
     reality-opts:
@@ -104,7 +128,7 @@ proxies:
     packet-encoding: xudp
     servername: lesson36.schoolpizorbz.xyz
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_12
+    name: 🇳🇱NL_13
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.202
@@ -113,7 +137,7 @@ proxies:
   - client-fingerprint: qq
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_13
+    name: 🇳🇱NL_14
     network: tcp
     port: 443
     reality-opts:
@@ -127,24 +151,8 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: lesson178.schoolpizorbz.xyz
-  - encryption: none
-    name: 🇫🇷FR_1
-    network: ws
-    port: 80
-    server: 152.228.162.19
-    type: vless
-    udp: true
-    uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
-    ws-opts:
-      headers:
-        Host: akamaized.net
-        User-Agent: Mozilla/5.0 (Unknown; Linux) AppleWebKit/538.1 (KHTML, like Gecko)
-          Chrome/v1.0.0 Safari/538.1
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_14
+    name: 🇳🇱NL_15
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 82.38.31.66
@@ -153,7 +161,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇷FR_2
+    name: 🇫🇷FR_1
     network: tcp
     port: 443
     reality-opts:
@@ -170,7 +178,7 @@ proxies:
   - client-fingerprint: qq
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_15
+    name: 🇳🇱NL_16
     network: tcp
     port: 443
     reality-opts:
@@ -184,8 +192,24 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: lesson199.schoolpizorbz.xyz
+  - encryption: none
+    name: 🇳🇱NL_17
+    network: ws
+    port: 80
+    server: sc-thenetherlands1.09vpn.com
+    type: vless
+    udp: true
+    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+    ws-opts:
+      headers:
+        Host: sc-thenetherlands1.09vpn.com
+        User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.10
+          (KHTML, like Gecko) Chrome/8.0.552.237 Safari/534.10
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_16
+    name: 🇳🇱NL_18
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 178.83.185.156
@@ -194,7 +218,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_17
+    name: 🇳🇱NL_19
     network: tcp
     port: 443
     reality-opts:
@@ -208,15 +232,15 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: www.apple.com
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_1
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    port: 443
-    server: 47.254.174.203
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL_20
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.179
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_18
+    name: 🇳🇱NL_21
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.203
@@ -232,7 +256,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇷FR_3
+    name: ❓Other_3
     network: tcp
     port: 443
     reality-opts:
@@ -246,6 +270,13 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: mother-earth.fyi
+  - cipher: aes-128-gcm
+    name: 🇬🇧GB_1
+    password: shadowsocks
+    port: 443
+    server: 141.98.101.179
+    type: ss
+    udp: true
   - client-fingerprint: firefox
     encryption: none
     flow: xtls-rprx-vision
@@ -261,56 +292,56 @@ proxies:
     packet-encoding: xudp
     servername: usr-6b09ce88-api-v3.alcors.net
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_19
+    name: 🇳🇱NL_22
     password: QCXDxuDlTTMD7jtgHUjIoj
     port: 8080
     server: 193.29.139.168
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_20
+    name: 🇳🇱NL_23
     password: QCXDxuDlTTMD7jtgHUjIoj
     port: 8080
     server: 193.29.139.212
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_21
+    name: 🇳🇱NL_24
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.191
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_22
+    name: 🇳🇱NL_25
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 443
     server: 82.38.31.162
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_23
+    name: 🇳🇱NL_26
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.176
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_24
+    name: 🇳🇱NL_27
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.184
     type: ss
     udp: true
   - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_2
+    name: ❓Other_4
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     port: 443
     server: 8.211.56.24
     type: ss
     udp: true
   - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_3
+    name: ❓Other_5
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     port: 443
     server: 8.209.80.17
@@ -381,50 +412,85 @@ proxies:
     server: 15.204.247.244
     type: ss
     udp: true
-  - cipher: aes-128-gcm
+  - cipher: chacha20-ietf-poly1305
     name: 🇺🇸US_6
+    password: DGjtV63aPW3E
+    port: 443
+    server: 67.220.73.247
+    type: ss
+    udp: true
+  - cipher: aes-128-gcm
+    name: 🇺🇸US_7
     password: shadowsocks
     port: 443
     server: 156.146.38.169
     type: ss
     udp: true
+  - client-fingerprint: firefox
+    encryption: none
+    flow: xtls-rprx-vision
+    name: 🇳🇱NL_28
+    network: tcp
+    port: 8443
+    server: 196.240.125.14
+    tls: true
+    type: vless
+    udp: true
+    uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+    xudp: true
+    packet-encoding: xudp
+    servername: api-v1-6b09ce88.vmagnum.win
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_25
+    name: 🇳🇱NL_29
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 443
     server: 82.38.31.165
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_26
+    name: 🇳🇱NL_30
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 82.38.31.35
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇺🇸US_7
+    name: 🇳🇱NL_31
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.215
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US_8
     password: LCvps-199-168-136-193-bak8443
     port: 443
     server: 49.51.39.148
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_27
+    name: 🇳🇱NL_32
     password: 4a2rfixophdjffa8KVA4Aa
     port: 8080
     server: 193.29.139.234
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_28
+    name: 🇳🇱NL_33
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 82.38.31.46
     type: ss
     udp: true
+  - cipher: aes-128-gcm
+    name: ❓Other_6
+    password: shadowsocks
+    port: 443
+    server: 158.173.20.208
+    type: ss
+    udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_29
+    name: 🇳🇱NL_34
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 443
     server: 193.29.139.235
@@ -433,7 +499,7 @@ proxies:
   - client-fingerprint: qq
     encryption: none
     flow: xtls-rprx-vision
-    name: ❓Other_2
+    name: ❓Other_7
     network: tcp
     port: 443
     reality-opts:
@@ -447,15 +513,22 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: deepl.com
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: ❓Other_8
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 8.209.73.203
+    type: ss
+    udp: true
   - cipher: chacha20-ietf-poly1305
-    name: ❓Other_3
+    name: 🇳🇱NL_35
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 193.29.139.147
     type: ss
     udp: true
   - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_4
+    name: 🇩🇪DE_1
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     port: 443
     server: 8.211.38.49
@@ -464,7 +537,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: ❓Other_4
+    name: 🇺🇸US_9
     network: tcp
     port: 443
     reality-opts:
@@ -481,7 +554,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_8
+    name: ❓Other_9
     network: tcp
     port: 443
     reality-opts:
@@ -498,7 +571,7 @@ proxies:
   - client-fingerprint: ios
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_9
+    name: 🇺🇸US_10
     network: tcp
     port: 443
     reality-opts:
@@ -512,10 +585,17 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: yahoo.com
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: ❓Other_10
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 47.254.128.109
+    type: ss
+    udp: true
   - client-fingerprint: firefox
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇩🇪DE_5
+    name: 🇩🇪DE_2
     network: tcp
     port: 8443
     reality-opts:
@@ -546,22 +626,6 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: al2.magazinnarubeva.ru
-  - encryption: none
-    name: 🇺🇸US_10
-    network: ws
-    port: 80
-    server: 38.107.232.36
-    type: vless
-    udp: true
-    uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-    ws-opts:
-      headers:
-        Host: ""
-        User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/534.24 (KHTML, like
-          Gecko) Chrome/11.0.696.3 Safari/534.24
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: aes-128-gcm
     name: 🇺🇸US_11
     password: shadowsocks
@@ -574,7 +638,7 @@ proxies:
     client-fingerprint: qq
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_30
+    name: 🇳🇱NL_36
     network: tcp
     port: 8443
     server: nl.alpheratzz.org
@@ -611,7 +675,7 @@ proxies:
     servername: yahoo.com
   - client-fingerprint: chrome
     encryption: none
-    name: ❓Other_5
+    name: 🇫🇮FI_1
     network: tcp
     port: 443
     server: 136.148.83.69
@@ -622,8 +686,25 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: szqbx-ru-77dc.my-fade.cloud
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: ❓Other_11
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+      short-id: ""
+    server: 47.253.226.114
+    tls: true
+    type: vless
+    udp: true
+    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+    xudp: true
+    packet-encoding: xudp
+    servername: www.cloudflare.com
   - cipher: aes-128-gcm
-    name: 🇬🇧GB_1
+    name: 🇬🇧GB_2
     password: shadowsocks
     port: 443
     server: 141.98.101.181
@@ -632,7 +713,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇷FR_4
+    name: 🇫🇷FR_2
     network: tcp
     port: 443
     reality-opts:
@@ -646,6 +727,13 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: mother-earth.fyi
+  - cipher: aes-128-gcm
+    name: 🇬🇧GB_3
+    password: shadowsocks
+    port: 443
+    server: 141.98.101.178
+    type: ss
+    udp: true
   - cipher: chacha20-ietf-poly1305
     name: 🇺🇸US_14
     password: hCCWOcIsK5wrFz4OX70rWf
@@ -670,10 +758,17 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: yahoo.com
+  - cipher: aes-128-gcm
+    name: 🇳🇱NL_37
+    password: shadowsocks
+    port: 443
+    server: 158.173.20.171
+    type: ss
+    udp: true
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇷FR_5
+    name: 🇫🇷FR_3
     network: tcp
     port: 443
     reality-opts:
@@ -690,7 +785,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_16
+    name: ❓Other_12
     network: tcp
     port: 443
     reality-opts:
@@ -705,7 +800,14 @@ proxies:
     packet-encoding: xudp
     servername: yahoo.com
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_31
+    name: 🇳🇱NL_38
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.201
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL_39
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.199
@@ -716,7 +818,7 @@ proxies:
     client-fingerprint: qq
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇮FI_1
+    name: 🇪🇪EE_2
     network: tcp
     port: 8443
     server: one.alpheratzz.org
@@ -729,41 +831,7 @@ proxies:
     servername: usr-6b09ce88-api-v3.alcors.net
   - client-fingerprint: chrome
     encryption: none
-    flow: xtls-rprx-vision
-    name: 🇵🇱PL_2
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-      short-id: "150a627d15154cf2"
-    server: 150.251.113.34
-    tls: true
-    type: vless
-    udp: true
-    uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-    xudp: true
-    packet-encoding: xudp
-    servername: www.cloudflare.com
-  - encryption: none
-    name: ❓Other_6
-    network: ws
-    port: 80
-    server: ov-france1.09vpn.com
-    type: vless
-    udp: true
-    uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-    ws-opts:
-      headers:
-        Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/36.0.1985.143 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
-    servername: ov-france1.09vpn.com
-  - client-fingerprint: chrome
-    encryption: none
-    name: 🇳🇱NL_32
+    name: 🇳🇱NL_40
     network: ws
     port: 8443
     server: 141.193.213.21
@@ -774,33 +842,13 @@ proxies:
     ws-opts:
       headers:
         Host: free-server.techsonic.dev
-        User-Agent: Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile
+        User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile
           Safari/537.36
       path: /free-server.techsonic.dev
     xudp: true
     packet-encoding: xudp
     servername: free-server.techsonic.dev
-  - alpn:
-      - ""
-    alterId: "0"
-    cipher: auto
-    name: ❓Other_7
-    network: ws
-    port: 443
-    server: 172.67.156.121
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
-    ws-opts:
-      headers:
-        Host: www.gptcloudai.com
-      path: /truth
-    xudp: true
-    packet-encoding: xudp
-    servername: www.gptcloudai.com
 proxy-groups:
   - name: 🚀 节点选择
     type: select
