@@ -151,22 +151,6 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: fuck.rkn
-  - encryption: none
-    name: 🇫🇷FR_3
-    network: ws
-    port: 80
-    server: 152.228.162.19
-    type: vless
-    udp: true
-    uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
-    ws-opts:
-      headers:
-        Host: akamaized.net
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/54.0.2840.71 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_15
     password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -175,7 +159,7 @@ proxies:
     type: ss
     udp: true
   - encryption: none
-    name: ❓Other_1
+    name: 🇳🇱NL_16
     network: ws
     port: 80
     server: sc-thenetherlands1.09vpn.com
@@ -185,25 +169,9 @@ proxies:
     ws-opts:
       headers:
         Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
+        User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
           AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
           Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
-  - encryption: none
-    name: 🇩🇪DE_1
-    network: ws
-    port: 80
-    server: OV-Germany1.09vpn.com
-    type: vless
-    udp: true
-    uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-    ws-opts:
-      headers:
-        Host: OV-Germany1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
@@ -274,7 +242,7 @@ proxies:
     encryption: none
     grpc-opts:
       grpc-service-name: grpc_common3
-    name: ❓Other_2
+    name: ❓Other_1
     network: grpc
     port: 51671
     reality-opts:
@@ -291,7 +259,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_16
+    name: 🇳🇱NL_17
     network: tcp
     port: 23576
     reality-opts:
@@ -306,21 +274,21 @@ proxies:
     packet-encoding: xudp
     servername: fuck.rkn
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_17
+    name: 🇳🇱NL_18
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 443
     server: 82.38.31.165
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_18
+    name: 🇳🇱NL_19
     password: oZIoA69Q8yhcQV8ka3Pa3A
     port: 8080
     server: 82.38.31.35
     type: ss
     udp: true
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_19
+    name: 🇳🇱NL_20
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.215
@@ -333,22 +301,6 @@ proxies:
     server: 49.51.39.148
     type: ss
     udp: true
-  - encryption: none
-    name: 🇳🇱NL_20
-    network: ws
-    port: 80
-    server: 163.172.214.188
-    type: vless
-    udp: true
-    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-    ws-opts:
-      headers:
-        Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/45.0.2454.85 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_21
     password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -402,7 +354,7 @@ proxies:
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: 🇩🇪DE_2
+    name: 🇩🇪DE_1
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 185.176.204.18
@@ -546,6 +498,19 @@ proxies:
     server: 82.38.31.184
     type: ss
     udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: ❓Other_2
+    network: tcp
+    port: 443
+    server: 81.163.22.114
+    tls: true
+    type: vless
+    udp: true
+    uuid: 00000000-0000-0001-0000-000000000000
+    xudp: true
+    packet-encoding: xudp
+    servername: oecxdhvdfbmwptoldi.fcloudservices.lat
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_30
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -638,22 +603,6 @@ proxies:
     server: 198.98.53.130
     type: ss
     udp: true
-  - encryption: none
-    name: 🇫🇷FR_4
-    network: ws
-    port: 80
-    server: ov-france1.09vpn.com
-    type: vless
-    udp: true
-    uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-    ws-opts:
-      headers:
-        Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.77 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: aes-256-gcm
     name: 🇺🇸US_17
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -693,7 +642,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: ❓Other_3
+    name: 🇳🇱NL_32
     network: tcp
     port: 443
     reality-opts:
@@ -730,7 +679,7 @@ proxies:
     type: ss
     udp: true
   - encryption: none
-    name: 🇫🇷FR_5
+    name: 🇫🇷FR_3
     network: ws
     port: 80
     server: ov-france1.09vpn.com
@@ -740,15 +689,15 @@ proxies:
     ws-opts:
       headers:
         Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/65.0.3325.181 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/52.0.2743.116 Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
     servername: ov-france1.09vpn.com
   - client-fingerprint: chrome
     encryption: none
-    name: 🇳🇱NL_32
+    name: 🇳🇱NL_33
     network: ws
     port: 8443
     server: 141.193.213.21
@@ -759,8 +708,8 @@ proxies:
     ws-opts:
       headers:
         Host: free-server.techsonic.dev
-        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/65.0.3325.181 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.110 Safari/537.36
       path: /free-server.techsonic.dev
     xudp: true
     packet-encoding: xudp
@@ -769,7 +718,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇩🇪DE_3
+    name: 🇩🇪DE_2
     network: ws
     port: 443
     server: 172.67.156.121
