@@ -6,6 +6,22 @@ proxies:
       server: 82.38.31.185
       type: ss
       udp: true
+    - client-fingerprint: qq
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_1"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+        short-id: a9dc98a7dc87a7dc
+      server: 176.108.245.73
+      servername: pawuk.belka.tv
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+      xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
@@ -59,6 +75,15 @@ proxies:
       server: 82.38.31.205
       type: ss
       udp: true
+    - encryption: none
+      name: "\U0001F1EC\U0001F1E7GB_1"
+      network: tcp
+      port: "35546"
+      server: 104.194.145.26
+      type: vless
+      udp: true
+      uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+      xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
@@ -99,7 +124,7 @@ proxies:
       type: ss
       udp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_1"
+      name: "\U0001F1E9\U0001F1EADE_2"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 185.176.204.18
@@ -155,7 +180,14 @@ proxies:
       type: ss
       udp: true
     - cipher: aes-128-gcm
-      name: "\U0001F1EC\U0001F1E7GB_1"
+      name: "\U0001F1EC\U0001F1E7GB_2"
+      password: shadowsocks
+      port: "443"
+      server: 141.98.101.178
+      type: ss
+      udp: true
+    - cipher: aes-128-gcm
+      name: "\U0001F1EC\U0001F1E7GB_3"
       password: shadowsocks
       port: "443"
       server: 141.98.101.179
@@ -198,12 +230,28 @@ proxies:
       uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
       xudp: true
     - cipher: aes-128-gcm
-      name: "\U0001F1EC\U0001F1E7GB_2"
+      name: "\U0001F1EC\U0001F1E7GB_4"
       password: shadowsocks
       port: "443"
       server: 141.98.101.181
       type: ss
       udp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_19"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+        short-id: 15affa0af66dfc79
+      server: 130.12.242.106
+      servername: deepl.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+      xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
@@ -382,8 +430,22 @@ proxies:
       udp: true
       uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
       xudp: true
+    - encryption: none
+      name: "\U0001F1E9\U0001F1EADE_3"
+      network: ws
+      port: "80"
+      server: OV-Germany1.09vpn.com
+      type: vless
+      udp: true
+      uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+      ws-opts:
+        headers:
+            Host: OV-Germany1.09vpn.com
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.186 Safari/537.36
+        path: /vless/
+      xudp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_19"
+      name: "\U0001F1F3\U0001F1F1NL_20"
       password: k1dBOmOB4oqi7Ump37a1bQ
       port: "8080"
       server: 82.38.31.217
@@ -403,30 +465,16 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17 (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
         path: /api/v3/ws/events?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
       xudp: true
     - cipher: chacha20-ietf-poly1305
-      name: "\U0001F1F3\U0001F1F1NL_20"
+      name: "\U0001F1F3\U0001F1F1NL_21"
       password: k1dBOmOB4oqi7Ump37a1bQ
       port: "8080"
       server: 82.38.31.218
       type: ss
       udp: true
-    - encryption: none
-      name: "\U0001F1F3\U0001F1F1NL_21"
-      network: ws
-      port: "80"
-      server: sc-thenetherlands1.09vpn.com
-      type: vless
-      udp: true
-      uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
-        path: /vless/
-      xudp: true
     - cipher: chacha20-ietf-poly1305
       name: "\U0001F1F3\U0001F1F1NL_22"
       password: k1dBOmOB4oqi7Ump37a1bQ
@@ -501,22 +549,6 @@ proxies:
       udp: true
       uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
       xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_2
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
-        short-id: ""
-      server: 47.251.25.74
-      servername: www.amazon.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 18805ff3-b420-45de-af18-93be14024ae8
-      xudp: true
     - cipher: chacha20-ietf-poly1305
       name: "\U0001F1F3\U0001F1F1NL_25"
       password: k1dBOmOB4oqi7Ump37a1bQ
@@ -568,9 +600,23 @@ proxies:
       server: 82.38.31.202
       type: ss
       udp: true
+    - encryption: none
+      name: ❓Other_2
+      network: ws
+      port: "80"
+      server: ov-france1.09vpn.com
+      type: vless
+      udp: true
+      uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+      ws-opts:
+        headers:
+            Host: ""
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36
+        path: /vless/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+      xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1EC\U0001F1E7GB_3"
+      name: "\U0001F1EC\U0001F1E7GB_5"
       network: xhttp
       port: "8443"
       server: 104.18.32.47
@@ -584,7 +630,7 @@ proxies:
       xudp: true
     - client-fingerprint: edge
       encryption: none
-      name: "\U0001F1EC\U0001F1E7GB_4"
+      name: ❓Other_3
       network: xhttp
       port: "8443"
       server: 172.64.155.209
@@ -600,7 +646,7 @@ proxies:
         - ""
       alterId: "0"
       cipher: auto
-      name: ❓Other_3
+      name: "\U0001F1E9\U0001F1EADE_4"
       network: ws
       port: "443"
       server: 172.67.156.121
