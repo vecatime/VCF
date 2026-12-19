@@ -95,22 +95,6 @@ proxies:
     uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
     xudp: true
     packet-encoding: xudp
-  - encryption: none
-    name: ❓Other_1
-    network: ws
-    port: 80
-    server: sc-thenetherlands1.09vpn.com
-    type: vless
-    udp: true
-    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-    ws-opts:
-      headers:
-        Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/70.0.3538.67 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_3
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -210,8 +194,9 @@ proxies:
     ws-opts:
       headers:
         Host: OV-Germany1.09vpn.com
-        User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/44.0.2403.157 Safari/537.36
+        User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; de-de; SAMSUNG GT-I9195
+          Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Version/1.5
+          Chrome/28.0.1500.94 Mobile Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
@@ -275,8 +260,8 @@ proxies:
     ws-opts:
       headers:
         Host: d1qgbph83a8fw2.cloudfront.net
-        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/70.0.3538.67 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/57.0.2987.133 Safari/537.36
       path: /
     xudp: true
     packet-encoding: xudp
@@ -303,7 +288,7 @@ proxies:
     type: ss
     udp: true
   - encryption: none
-    name: ❓Other_2
+    name: 🇫🇷FR_3
     network: ws
     port: 80
     server: ov-france1.09vpn.com
@@ -313,8 +298,8 @@ proxies:
     ws-opts:
       headers:
         Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/51.0.2704.106 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/49.0.2623.112 Safari/537.36
       path: /vless/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
     xudp: true
     packet-encoding: xudp
@@ -381,23 +366,6 @@ proxies:
     server: 82.38.31.217
     type: ss
     udp: true
-  - encryption: none
-    name: 🇫🇷FR_3
-    network: ws
-    port: 80
-    server: ov-france1.09vpn.com
-    type: vless
-    udp: true
-    uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-    ws-opts:
-      headers:
-        Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/67.0.3396.99 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
-    servername: ov-france1.09vpn.com
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
@@ -478,6 +446,23 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: www.amazon.com
+  - encryption: none
+    name: ❓Other_1
+    network: ws
+    port: 80
+    server: 152.228.162.19
+    type: vless
+    udp: true
+    uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
+    ws-opts:
+      headers:
+        Host: akamaized.net
+        User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile
+          Safari/537.36
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
   - cipher: aes-256-gcm
     name: 🇩🇪DE_3
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -511,7 +496,7 @@ proxies:
       headers:
         Host: sc-thenetherlands1.09vpn.com
         User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
+          like Gecko) Chrome/67.0.3396.99 Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
@@ -557,42 +542,10 @@ proxies:
     server: 149.40.57.134
     type: ss
     udp: true
-  - encryption: none
-    name: ❓Other_3
-    network: ws
-    port: 80
-    server: ov-france1.09vpn.com
-    type: vless
-    udp: true
-    uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-    ws-opts:
-      headers:
-        Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/66.0.3359.117 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
-  - encryption: none
-    name: ❓Other_4
-    network: ws
-    port: 80
-    server: ov-germany1.09vpn.com
-    type: vless
-    udp: true
-    uuid: 18535741-e8b3-4b43-9348-785b55936751
-    ws-opts:
-      headers:
-        Host: ov-germany1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/57.0.2987.133 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇫🇷FR_4
+    name: ❓Other_2
     network: tcp
     port: 443
     reality-opts:
@@ -609,7 +562,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: ❓Other_5
+    name: 🇺🇸US_12
     network: tcp
     port: 28190
     reality-opts:
@@ -624,7 +577,7 @@ proxies:
     packet-encoding: xudp
     servername: aws.amazon.com
   - cipher: aes-256-gcm
-    name: 🇺🇸US_12
+    name: 🇺🇸US_13
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 193.151.160.9
@@ -634,7 +587,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇺🇸US_13
+    name: 🇺🇸US_14
     network: tcp
     port: 18000
     server: 38.110.1.246
@@ -656,8 +609,8 @@ proxies:
     ws-opts:
       headers:
         Host: varzesh3.com
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/68.0.3440.75 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/51.0.2704.63 Safari/537.36
       path: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
     xudp: true
     packet-encoding: xudp
@@ -678,25 +631,9 @@ proxies:
     packet-encoding: xudp
     servername: play.google.com
   - client-fingerprint: chrome
-    encryption: mlkem768x25519plus.native.0rtt.m-NE7DJeGYnVqZv4eXuWwpgQ7n4g03PTTYRTCipqd00
-    name: 🇩🇪DE_6
-    network: tcp
-    port: 8080
-    reality-opts:
-      public-key: OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0
-      short-id: "a3d8fe580e902db4"
-    server: dl4.viramiss.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 96f3918d-3e2d-4cc6-ae60-067348d6a880
-    xudp: true
-    packet-encoding: xudp
-    servername: play.google.com
-  - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇺🇸US_14
+    name: 🇺🇸US_15
     network: tcp
     port: 23576
     reality-opts:
@@ -714,7 +651,7 @@ proxies:
       - http/1.1
     client-fingerprint: chrome
     encryption: none
-    name: 🇩🇪DE_7
+    name: 🇩🇪DE_6
     network: ws
     port: 2083
     server: 45.131.4.255
@@ -725,16 +662,15 @@ proxies:
     ws-opts:
       headers:
         Host: site.check-looks.space
-        User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile
-          Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/52.0.2743.116 Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     xudp: true
     packet-encoding: xudp
     servername: site.check-looks.space
   - client-fingerprint: chrome
     encryption: none
-    name: 🇩🇪DE_8
+    name: 🇩🇪DE_7
     network: ws
     port: 2083
     server: 104.17.157.48
@@ -745,15 +681,15 @@ proxies:
     ws-opts:
       headers:
         Host: site.check-looks.space
-        User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/67.0.3396.99 Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
     xudp: true
     packet-encoding: xudp
     servername: site.check-looks.space
   - client-fingerprint: chrome
     encryption: none
-    name: 🇩🇪DE_9
+    name: 🇩🇪DE_8
     network: ws
     port: 2083
     server: 104.17.138.33
@@ -764,16 +700,15 @@ proxies:
     ws-opts:
       headers:
         Host: site.check-looks.space
-        User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; SM-J120M Build/LMY47X)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
-          Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/68.0.3440.106 Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     xudp: true
     packet-encoding: xudp
     servername: site.check-looks.space
   - client-fingerprint: safari
     encryption: none
-    name: 🇩🇪DE_10
+    name: 🇩🇪DE_9
     network: ws
     port: 2083
     server: 172.64.150.13
@@ -784,15 +719,16 @@ proxies:
     ws-opts:
       headers:
         Host: site.check-looks.space
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/66.0.3359.117 Safari/537.36
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0; MYA-L22 Build/HUAWEIMYA-L22)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile
+          Safari/537.36
       path: /
     xudp: true
     packet-encoding: xudp
     servername: site.check-looks.space
   - client-fingerprint: edge
     encryption: none
-    name: 🇩🇪DE_11
+    name: 🇩🇪DE_10
     network: ws
     port: 2083
     server: 104.17.145.145
@@ -803,8 +739,8 @@ proxies:
     ws-opts:
       headers:
         Host: site.check-looks.space
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/54.0.2840.71 Safari/537.36
+        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
       path: /
     xudp: true
     packet-encoding: xudp
@@ -813,7 +749,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇩🇪DE_12
+    name: 🇩🇪DE_11
     network: ws
     port: 443
     server: 172.67.156.121
