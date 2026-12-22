@@ -16,26 +16,10 @@ proxies:
     xudp: true
     packet-encoding: xudp
     servername: fuck.rkn
-  - encryption: none
-    name: 🇳🇱NL_2
-    network: ws
-    port: 80
-    server: 163.172.214.188
-    type: vless
-    udp: true
-    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-    ws-opts:
-      headers:
-        Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: 🇳🇱NL_3
+    name: 🇳🇱NL_2
     network: tcp
     port: 23576
     reality-opts:
@@ -50,12 +34,29 @@ proxies:
     packet-encoding: xudp
     servername: fuck.rkn
   - cipher: chacha20-ietf-poly1305
-    name: 🇳🇱NL_4
+    name: 🇳🇱NL_3
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.178
     type: ss
     udp: true
+  - encryption: none
+    name: 🇳🇱NL_4
+    network: ws
+    port: 80
+    server: sc-thenetherlands1.09vpn.com
+    type: vless
+    udp: true
+    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+    ws-opts:
+      headers:
+        Host: sc-thenetherlands1.09vpn.com
+        User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile
+          Safari/537.36
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_5
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -160,6 +161,22 @@ proxies:
     server: 82.38.31.200
     type: ss
     udp: true
+  - encryption: none
+    name: 🇩🇪DE_1
+    network: ws
+    port: 80
+    server: ov-germany1.09vpn.com
+    type: vless
+    udp: true
+    uuid: 18535741-e8b3-4b43-9348-785b55936751
+    ws-opts:
+      headers:
+        Host: ov-germany1.09vpn.com
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/68.0.3440.106 Safari/537.36
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
@@ -226,22 +243,6 @@ proxies:
     server: 82.38.31.46
     type: ss
     udp: true
-  - encryption: none
-    name: 🇩🇪DE_1
-    network: ws
-    port: 80
-    server: OV-Germany1.09vpn.com
-    type: vless
-    udp: true
-    uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-    ws-opts:
-      headers:
-        Host: OV-Germany1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/49.0.2623.112 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_20
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -249,6 +250,22 @@ proxies:
     server: 82.38.31.185
     type: ss
     udp: true
+  - encryption: none
+    name: 🇫🇷FR_4
+    network: ws
+    port: 80
+    server: ov-france1.09vpn.com
+    type: vless
+    udp: true
+    uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+    ws-opts:
+      headers:
+        Host: ov-france1.09vpn.com
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/60.0.3112.90 Safari/537.36
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_21
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -271,7 +288,7 @@ proxies:
     type: ss
     udp: true
   - encryption: none
-    name: ❓Other_1
+    name: 🇫🇷FR_5
     network: ws
     port: 80
     server: ov-france1.09vpn.com
@@ -281,8 +298,9 @@ proxies:
     ws-opts:
       headers:
         Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/42.0.2311.135 Safari/537.36
+        User-Agent: Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile
+          Safari/537.36
       path: /vless/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
     xudp: true
     packet-encoding: xudp
@@ -331,7 +349,7 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: ❓Other_2
+    name: ❓Other_1
     network: tcp
     port: 443
     reality-opts:
@@ -471,23 +489,6 @@ proxies:
   - client-fingerprint: chrome
     encryption: none
     flow: xtls-rprx-vision
-    name: ❓Other_3
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
-      short-id: ""
-    server: 47.251.25.74
-    tls: true
-    type: vless
-    udp: true
-    uuid: 18805ff3-b420-45de-af18-93be14024ae8
-    xudp: true
-    packet-encoding: xudp
-    servername: www.amazon.com
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
     name: 🇺🇸US_9
     network: tcp
     port: 23576
@@ -547,8 +548,8 @@ proxies:
     ws-opts:
       headers:
         Host: botw.ircloud.space
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/63.0.3239.132 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.110 Safari/537.36
       path: /ss
     xudp: true
     packet-encoding: xudp
