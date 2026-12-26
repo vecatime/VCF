@@ -27,8 +27,8 @@ proxies:
     ws-opts:
       headers:
         Host: sc-thenetherlands1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/70.0.3538.102 Safari/537.36
+        User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/65.0.3325.181 Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
@@ -244,8 +244,8 @@ proxies:
     ws-opts:
       headers:
         Host: akamaized.net
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/59.0.3071.115 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/46.0.2490.80 Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
@@ -264,19 +264,19 @@ proxies:
     type: ss
     udp: true
   - encryption: none
-    name: 🇩🇪DE_1
+    name: ❓Other_2
     network: ws
     port: 80
-    server: ov-germany1.09vpn.com
+    server: ov-france1.09vpn.com
     type: vless
     udp: true
-    uuid: 18535741-e8b3-4b43-9348-785b55936751
+    uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
     ws-opts:
       headers:
-        Host: ov-germany1.09vpn.com
+        Host: ov-france1.09vpn.com
         User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.102 Safari/537.36
-      path: /vless/
+          like Gecko) Chrome/63.0.3239.84 Safari/537.36
+      path: /vless/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
     xudp: true
     packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
@@ -300,22 +300,6 @@ proxies:
     server: 141.98.101.181
     type: ss
     udp: true
-  - encryption: none
-    name: 🇩🇪DE_2
-    network: ws
-    port: 80
-    server: OV-Germany1.09vpn.com
-    type: vless
-    udp: true
-    uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-    ws-opts:
-      headers:
-        Host: OV-Germany1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.110 Safari/537.36
-      path: /vless/
-    xudp: true
-    packet-encoding: xudp
   - cipher: chacha20-ietf-poly1305
     name: 🇳🇱NL_26
     password: k1dBOmOB4oqi7Ump37a1bQ
@@ -344,8 +328,25 @@ proxies:
     server: 82.38.31.162
     type: ss
     udp: true
-  - encryption: none
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
     name: 🇫🇷FR_3
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+      short-id: "e6"
+    server: 161.97.160.224
+    tls: true
+    type: vless
+    udp: true
+    uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+    xudp: true
+    packet-encoding: xudp
+    servername: passport.yandex.ru
+  - encryption: none
+    name: 🇫🇷FR_4
     network: ws
     port: 80
     server: ov-france1.09vpn.com
@@ -355,8 +356,8 @@ proxies:
     ws-opts:
       headers:
         Host: ov-france1.09vpn.com
-        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/60.0.3112.90 Safari/537.36
+        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
       path: /vless/
     xudp: true
     packet-encoding: xudp
@@ -543,7 +544,7 @@ proxies:
       - ""
     alterId: "0"
     cipher: auto
-    name: 🇩🇪DE_3
+    name: 🇩🇪DE_1
     network: ws
     port: 443
     server: 172.67.156.121
@@ -561,7 +562,7 @@ proxies:
     servername: www.gptcloudai.com
   - client-fingerprint: qq
     encryption: none
-    name: 🇩🇪DE_4
+    name: 🇩🇪DE_2
     network: ws
     port: 2083
     server: 188.114.99.137
@@ -572,8 +573,9 @@ proxies:
     ws-opts:
       headers:
         Host: site.check-looks.space
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/70.0.3538.102 Safari/537.36
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile
+          Safari/537.36
       path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     xudp: true
     packet-encoding: xudp
@@ -591,8 +593,8 @@ proxies:
     ws-opts:
       headers:
         Host: jp3.yohototo.top
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/69.0.3497.100 Safari/537.36
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/51.0.2704.63 Safari/537.36
       path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
       early-data-header-name: Sec-WebSocket-Protocol
       max-early-data: 2560
